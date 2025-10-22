@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>McKenna's Concrete | Chadwick, Illinois</title>
+    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;600&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary: #f36b21;
+            --dark: #333;
+            --light: #f8f8f8;
+            --gray: #ddd;
+        }
+
+        body {
+            margin: 0;
+            font-family: 'Open Sans', sans-serif;
+            color: var(--dark);
+            background-color: var(--light);
+        }
+
+        header {
+            background: white;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 1rem 2rem;
+            box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+            position: sticky;
+            top: 0;
+            z-index: 10;
+        }
+
+        header h1 {
+            font-family: 'Oswald', sans-serif;
+            font-weight: 600;
+            margin: 0;
+        }
+
+        nav a {
+            margin: 0 1rem;
+            text-decoration: none;
+            color: var(--dark);
+            font-weight: 600;
+        }
+
+        nav a:hover {
+            color: var(--primary);
+        }
+
+        .cta-btn {
+            background: var(--primary);
+            color: white;
+            padding: 0.5rem 1rem;
+            border-radius: 4px;
+            text-decoration: none;
+        }
+
+        .hero {
+            background: url('https://images.unsplash.com/photo-1568605114967-8130f3a36994?auto=format&fit=crop&w=1600&q=80') center/cover no-repeat;
+            height: 80vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            color: white;
+            text-align: center;
+            position: relative;
+        }
+
+        .hero::after {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: rgba(0, 0, 0, 0.4);
+        }
+
+        .hero h2, .hero p, .hero a {
+            position: relative;
+            z-index: 1;
+        }
+
+        .hero h2 {
+            font-family: 'Oswald', sans-serif;
+            font-size: 3rem;
+            margin-bottom: 1rem;
+        }
+
+        .hero p {
+            font-size: 1.2rem;
+            margin-bottom: 2rem;
+        }
+
+        section {
+            padding: 4rem 2rem;
+            max-width: 1100px;
+            margin: 0 auto;
+        }
+
+        h3 {
+            font-family: 'Oswald', sans-serif;
+            font-size: 2rem;
+            text-align: center;
+            margin-bottom: 1.5rem;
+        }
+
+        .services {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 1.5rem;
+        }
+
+        .service {
+            background: white;
+            padding: 1.5rem;
+            border-radius: 8px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+            text-align: center;
+        }
+
+        .gallery {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 1rem;
+        }
+
+        .gallery img {
+            width: 100%;
+            border-radius: 8px;
+        }
+
+        form {
+            display: flex;
+            flex-direction: column;
+            gap: 1rem;
+            max-width: 500px;
+            margin: 0 auto;
+        }
+
+        input, textarea {
+            padding: 0.75rem;
+            border: 1px solid var(--gray);
+            border-radius: 4px;
+            font-size: 1rem;
+            width: 100%;
+        }
+
+        button {
+            background: var(--primary);
+            color: white;
+            border: none;
+            padding: 0.75rem;
+            font-size: 1rem;
+            border-radius: 4px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background: #e35f19;
+        }
+
+        footer {
+            background: var(--dark);
+            color: white;
+            text-align: center;
+            padding: 1rem;
+        }
+
+        @media (max-width: 600px) {
+            .hero h2 { font-size: 2rem; }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>McKenna's Concrete</h1>
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#services">Services</a>
+            <a href="#gallery">Gallery</a>
+            <a href="#contact">Contact</a>
+            <a href="#contact" class="cta-btn">Get a Quote</a>
+        </nav>
+    </header>
+
+    <section class="hero" id="home">
+        <h2>Concrete Built to Last</h2>
+        <p>Serving Chadwick, Illinois and surrounding areas with quality you can stand on.</p>
+        <a href="#contact" class="cta-btn">Request a Free Quote</a>
+    </section>
+
+    <section id="about">
+        <h3>About Us</h3>
+        <p style="text-align:center; max-width:800px; margin:0 auto;">
+            McKenna’s Concrete is a trusted, family-owned business proudly serving Chadwick and nearby communities. We specialize in durable, high-quality concrete work for homes and businesses — built with care, precision, and integrity.
+        </p>
+    </section>
+
+    <section id="services">
+        <h3>Our Services</h3>
+        <div class="services">
+            <div class="service"><h4>Driveways</h4><p>Smooth, strong, and built to last through every season.</p></div>
+            <div class="service"><h4>Patios & Walkways</h4><p>Beautiful, functional concrete spaces for relaxing and entertaining.</p></div>
+            <div class="service"><h4>Foundations & Slabs</h4><p>Reliable groundwork for homes, garages, and shops.</p></div>
+            <div class="service"><h4>Decorative Concrete</h4><p>Add texture, pattern, and style to your property.</p></div>
+            <div class="service"><h4>Commercial Projects</h4><p>Trusted concrete solutions for local businesses.</p></div>
+        </div>
+    </section>
+
+    <section id="gallery">
+        <h3>Project Gallery</h3>
+        <div class="gallery">
+            <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=600&q=80" alt="Concrete driveway">
+            <img src="https://images.unsplash.com/photo-1586105251261-72a756497a12?auto=format&fit=crop&w=600&q=80" alt="Stamped concrete">
+            <img src="https://images.unsplash.com/photo-1617093727343-374abe9d5632?auto=format&fit=crop&w=600&q=80" alt="Concrete patio">
+        </div>
+    </section>
+
+    <section id="contact">
+        <h3>Contact Us</h3>
+        <form>
+            <input type="text" placeholder="Name" required>
+            <input type="email" placeholder="Email" required>
+            <input type="tel" placeholder="Phone" required>
+            <textarea rows="4" placeholder="Tell us about your project..." required></textarea>
+            <button type="submit">Request Your Free Quote</button>
+        </form>
+    </section>
+
+    <footer>
+        <p>© 2025 McKenna’s Concrete • Chadwick, Illinois • All Rights Reserved</p>
+    </footer>
+</body>
+</html>
